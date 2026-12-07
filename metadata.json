@@ -1,0 +1,6 @@
+{
+  "name": "FITNESS & ACTIVE — Tienda Online de Ropa Deportiva",
+  "description": "Tienda online peruana de ropa deportiva para mujeres y hombres en Lima Metropolitana y Callao. Viste tu mejor versión con comodidad, funcionalidad y estilo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
